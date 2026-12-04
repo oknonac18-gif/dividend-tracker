@@ -1,8 +1,8 @@
 {
   "meta": {
-    "updated": "2026-12-05T00:19:31+09:00",
-    "vix": 20.6,
-    "vix_updated": "2026-12-05T00:16:42+09:00"
+    "updated": "2026-12-05T02:53:14+09:00",
+    "vix": 20.37,
+    "vix_updated": "2026-12-05T02:50:13+09:00"
   },
   "stocks": [
     {
@@ -133,7 +133,7 @@
       "yield_error": true,
       "annual_dividend": 110.0,
       "market_cap": 192977993728,
-      "per": 18.24276,
+      "per": 18.269865,
       "pbr": 1.3385959,
       "op_margin": 7.19,
       "payout_ratio": 55.03,
@@ -2211,7 +2211,7 @@
       "yield_error": true,
       "annual_dividend": 80.0,
       "market_cap": 801782628352,
-      "per": 17.01524,
+      "per": 16.724342,
       "pbr": 1.9392114,
       "op_margin": 16.83,
       "payout_ratio": 41.32,
