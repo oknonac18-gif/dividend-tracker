@@ -1,8 +1,8 @@
 {
   "meta": {
-    "updated": "2026-12-12T08:54:18+09:00",
+    "updated": "2026-12-12T11:21:51+09:00",
     "vix": 23.25,
-    "vix_updated": "2026-12-12T08:52:11+09:00"
+    "vix_updated": "2026-12-12T11:19:40+09:00"
   },
   "stocks": [
     {
@@ -3330,7 +3330,7 @@
       "yield_error": true,
       "annual_dividend": 126.0,
       "market_cap": 18862632337408,
-      "per": 17.962673,
+      "per": 18.426798,
       "pbr": 1.9256142,
       "op_margin": 3.08,
       "payout_ratio": 40.82,
