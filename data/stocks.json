@@ -1,8 +1,8 @@
 {
   "meta": {
-    "updated": "2026-12-18T17:45:40+09:00",
-    "vix": 21.12,
-    "vix_updated": "2026-12-18T17:42:58+09:00"
+    "updated": "2026-12-18T22:18:41+09:00",
+    "vix": 20.74,
+    "vix_updated": "2026-12-18T22:15:46+09:00"
   },
   "stocks": [
     {
@@ -59,8 +59,8 @@
       "yield_error": true,
       "annual_dividend": 40.0,
       "market_cap": 71709089792,
-      "per": 13.501715,
-      "pbr": 0.8211089,
+      "per": 13.383474,
+      "pbr": 0.8211094,
       "op_margin": 6.58,
       "payout_ratio": 41.58,
       "equity_ratio": 68.22,
@@ -86,7 +86,7 @@
         40.0
       ],
       "high_52w": 1332.0,
-      "low_52w": 1022.0,
+      "low_52w": 1026.0,
       "ma25": 1272.1,
       "ma75": 1223.8,
       "error": null
@@ -231,7 +231,7 @@
       "yield_error": true,
       "annual_dividend": 45.75,
       "market_cap": 239736487936,
-      "per": 16.505592,
+      "per": 16.42396,
       "pbr": 2.2836196,
       "op_margin": 22.62,
       "payout_ratio": 62.86,
@@ -274,7 +274,7 @@
       "yield_error": true,
       "annual_dividend": 60.33,
       "market_cap": 28234893312,
-      "per": 14.022074,
+      "per": 14.003072,
       "pbr": 1.4952542,
       "op_margin": 9.99,
       "payout_ratio": 54.44,
@@ -344,7 +344,7 @@
         110.0
       ],
       "high_52w": 2445.0,
-      "low_52w": 2075.0,
+      "low_52w": 2100.0,
       "ma25": 2232.2,
       "ma75": 2259.4,
       "error": null
@@ -617,7 +617,7 @@
       "yield": 379.0,
       "yield_error": true,
       "annual_dividend": 73.0,
-      "market_cap": 1474219343872,
+      "market_cap": 1474471133184,
       "per": 11.970529,
       "pbr": 1.5506184,
       "op_margin": 22.89,
@@ -833,7 +833,7 @@
       "yield_error": true,
       "annual_dividend": 87.0,
       "market_cap": 70787997696,
-      "per": 12.15894,
+      "per": 12.367801,
       "pbr": 1.3877288,
       "op_margin": 10.93,
       "payout_ratio": 58.6,
@@ -903,7 +903,7 @@
         50.0
       ],
       "high_52w": 1827.0,
-      "low_52w": 1150.25,
+      "low_52w": 1164.25,
       "ma25": 1673.7,
       "ma75": 1695.8,
       "error": null
@@ -1177,7 +1177,7 @@
       "yield_error": true,
       "annual_dividend": 50.0,
       "market_cap": 15308177408,
-      "per": 10.155114,
+      "per": 10.146916,
       "pbr": 0.676515,
       "op_margin": 10.63,
       "payout_ratio": 32.29,
@@ -1419,7 +1419,7 @@
       "yield_error": true,
       "annual_dividend": 94.0,
       "market_cap": 35187384320,
-      "per": 12.513776,
+      "per": 12.567096,
       "pbr": 1.2482713,
       "op_margin": 24.08,
       "payout_ratio": 50.36,
@@ -1594,7 +1594,7 @@
         104.0
       ],
       "high_52w": 3655.0,
-      "low_52w": 2796.0,
+      "low_52w": 2806.0,
       "ma25": 3485.1,
       "ma75": 3497.0,
       "error": null
@@ -1653,7 +1653,7 @@
       "yield_error": true,
       "annual_dividend": 75.0,
       "market_cap": 529157652480,
-      "per": 14.493597,
+      "per": 14.760345,
       "pbr": 1.5104405,
       "op_margin": 7.42,
       "payout_ratio": 42.34,
@@ -1696,7 +1696,7 @@
       "yield_error": true,
       "annual_dividend": 70.0,
       "market_cap": 70616489984,
-      "per": 19.860699,
+      "per": 19.320446,
       "pbr": 1.4134889,
       "op_margin": 5.64,
       "payout_ratio": 69.73,
@@ -1739,7 +1739,7 @@
       "yield_error": true,
       "annual_dividend": 150.0,
       "market_cap": 259993190400,
-      "per": 14.270135,
+      "per": 14.390749,
       "pbr": 0.89122087,
       "op_margin": 2.52,
       "payout_ratio": 46.74,
@@ -1825,7 +1825,7 @@
       "yield_error": true,
       "annual_dividend": 59.0,
       "market_cap": 88331788288,
-      "per": 11.20109,
+      "per": 10.979252,
       "pbr": 0.84160787,
       "op_margin": 9.2,
       "payout_ratio": 47.31,
@@ -1954,7 +1954,7 @@
       "yield_error": true,
       "annual_dividend": 90.0,
       "market_cap": 55434420224,
-      "per": 12.803634,
+      "per": 12.626591,
       "pbr": 0.6903158,
       "op_margin": 7.89,
       "payout_ratio": 52.99,
@@ -2041,7 +2041,7 @@
       "annual_dividend": 60.0,
       "market_cap": 354691252224,
       "per": 10.72536,
-      "pbr": 1.4390148,
+      "pbr": 1.4390088,
       "op_margin": 4.4,
       "payout_ratio": 27.96,
       "equity_ratio": 27.68,
@@ -2169,7 +2169,7 @@
       "yield_error": true,
       "annual_dividend": 156.0,
       "market_cap": 141062438912,
-      "per": 11.461278,
+      "per": 11.4754095,
       "pbr": 1.0611945,
       "op_margin": 10.35,
       "payout_ratio": 43.72,
@@ -2282,7 +2282,7 @@
         100.0
       ],
       "high_52w": 4514.0,
-      "low_52w": 3051.0,
+      "low_52w": 3080.0,
       "ma25": 4027.0,
       "ma75": 4038.0,
       "error": null
@@ -2540,7 +2540,7 @@
         160.0
       ],
       "high_52w": 8660.0,
-      "low_52w": 3910.0,
+      "low_52w": 3925.0,
       "ma25": 6095.2,
       "ma75": 6393.1,
       "error": null
@@ -2626,7 +2626,7 @@
         190.0
       ],
       "high_52w": 7980.0,
-      "low_52w": 4914.0,
+      "low_52w": 4948.0,
       "ma25": 5942.0,
       "ma75": 6668.8,
       "error": null
@@ -2798,7 +2798,7 @@
         202.0
       ],
       "high_52w": 7499.0,
-      "low_52w": 4485.0,
+      "low_52w": 4604.0,
       "ma25": 7114.9,
       "ma75": 6396.6,
       "error": null
@@ -2986,7 +2986,7 @@
       "yield_error": true,
       "annual_dividend": 232.0,
       "market_cap": 151824351232,
-      "per": 18.479256,
+      "per": 18.7846,
       "pbr": 2.8035142,
       "op_margin": 15.05,
       "payout_ratio": 96.45,
@@ -3115,7 +3115,7 @@
       "yield_error": true,
       "annual_dividend": 74.0,
       "market_cap": 63652241408,
-      "per": 25.630592,
+      "per": 26.051275,
       "pbr": 3.410962,
       "op_margin": 9.28,
       "payout_ratio": 45.8,
@@ -3201,7 +3201,7 @@
       "yield_error": true,
       "annual_dividend": 48.0,
       "market_cap": 2147426107392,
-      "per": 11.209357,
+      "per": 11.208577,
       "pbr": 1.0298074,
       "op_margin": 8.82,
       "payout_ratio": 32.03,
@@ -3228,7 +3228,7 @@
         46.0
       ],
       "high_52w": 1906.0,
-      "low_52w": 1365.5,
+      "low_52w": 1368.0,
       "ma25": 1589.3,
       "ma75": 1594.3,
       "error": null
@@ -3556,7 +3556,7 @@
         120.0
       ],
       "high_52w": 6328.0,
-      "low_52w": 4211.0,
+      "low_52w": 4275.0,
       "ma25": 4691.6,
       "ma75": 4846.6,
       "error": null
@@ -3642,7 +3642,7 @@
         42.0
       ],
       "high_52w": 1943.75,
-      "low_52w": 1320.25,
+      "low_52w": 1331.5,
       "ma25": 1609.9,
       "ma75": 1700.6,
       "error": null
@@ -3728,7 +3728,7 @@
       "yield_error": true,
       "annual_dividend": 104.0,
       "market_cap": 33699078864896,
-      "per": 12.28685,
+      "per": 12.579739,
       "pbr": 1.4800225,
       "op_margin": 46.22,
       "payout_ratio": 40.58,
@@ -3798,7 +3798,7 @@
         89.5
       ],
       "high_52w": 3630.0,
-      "low_52w": 2446.0,
+      "low_52w": 2463.5,
       "ma25": 3046.4,
       "ma75": 3222.2,
       "error": null
@@ -3841,7 +3841,7 @@
         175.9
       ],
       "high_52w": 6680.0,
-      "low_52w": 4428.0,
+      "low_52w": 4450.0,
       "ma25": 5378.5,
       "ma75": 5701.3,
       "error": null
@@ -3986,7 +3986,7 @@
       "yield_error": true,
       "annual_dividend": 84.0,
       "market_cap": 10601169420288,
-      "per": 15.370646,
+      "per": 15.308511,
       "pbr": 2.12619,
       "op_margin": 17.11,
       "payout_ratio": 43.62,
