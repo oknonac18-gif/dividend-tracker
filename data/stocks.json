@@ -1,8 +1,8 @@
 {
   "meta": {
-    "updated": "2026-12-31T05:58:52+09:00",
-    "vix": 16.86,
-    "vix_updated": "2026-12-31T05:56:06+09:00"
+    "updated": "2026-12-31T18:51:53+09:00",
+    "vix": 17.72,
+    "vix_updated": "2026-12-31T18:49:19+09:00"
   },
   "stocks": [
     {
@@ -12,7 +12,7 @@
       "price": 4956.0,
       "prev_close": 4943.0,
       "day_change_pct": 0.26,
-      "yield": 435.0,
+      "yield": 434.0,
       "yield_error": true,
       "annual_dividend": 215.0,
       "market_cap": 475934818304,
@@ -44,8 +44,8 @@
       ],
       "high_52w": 5818.0,
       "low_52w": 4535.0,
-      "ma25": 4896.9,
-      "ma75": 4820.8,
+      "ma25": 4899.2,
+      "ma75": 4822.6,
       "error": null
     },
     {
@@ -55,7 +55,7 @@
       "price": 1310.0,
       "prev_close": 1308.0,
       "day_change_pct": 0.15,
-      "yield": 306.0,
+      "yield": 305.0,
       "yield_error": true,
       "annual_dividend": 40.0,
       "market_cap": 72316321792,
@@ -87,8 +87,8 @@
       ],
       "high_52w": 1347.0,
       "low_52w": 1044.0,
-      "ma25": 1291.9,
-      "ma75": 1235.5,
+      "ma25": 1292.6,
+      "ma75": 1236.5,
       "error": null
     },
     {
@@ -98,7 +98,7 @@
       "price": 2224.0,
       "prev_close": 2190.0,
       "day_change_pct": 1.55,
-      "yield": 237.0,
+      "yield": 234.0,
       "yield_error": true,
       "annual_dividend": 52.0,
       "market_cap": 4290948366336,
@@ -130,8 +130,8 @@
       ],
       "high_52w": 2439.0,
       "low_52w": 1670.0,
-      "ma25": 2179.1,
-      "ma75": 2110.9,
+      "ma25": 2180.9,
+      "ma75": 2112.4,
       "error": null
     },
     {
@@ -141,7 +141,7 @@
       "price": 3395.0,
       "prev_close": 3375.0,
       "day_change_pct": 0.59,
-      "yield": 326.0,
+      "yield": 324.0,
       "yield_error": true,
       "annual_dividend": 110.0,
       "market_cap": 196547067904,
@@ -173,8 +173,8 @@
       ],
       "high_52w": 3485.0,
       "low_52w": 2876.0,
-      "ma25": 3333.1,
-      "ma75": 3283.4,
+      "ma25": 3335.6,
+      "ma75": 3284.9,
       "error": null
     },
     {
@@ -184,7 +184,7 @@
       "price": 3265.0,
       "prev_close": 3255.0,
       "day_change_pct": 0.31,
-      "yield": 430.0,
+      "yield": 429.0,
       "yield_error": true,
       "annual_dividend": 140.0,
       "market_cap": 45835808768,
@@ -216,8 +216,8 @@
       ],
       "high_52w": 4155.0,
       "low_52w": 2950.0,
-      "ma25": 3119.2,
-      "ma75": 3148.3,
+      "ma25": 3125.0,
+      "ma75": 3149.8,
       "error": null
     },
     {
@@ -227,7 +227,7 @@
       "price": 1206.0,
       "prev_close": 1211.5,
       "day_change_pct": -0.45,
-      "yield": 382.0,
+      "yield": 384.0,
       "yield_error": true,
       "annual_dividend": 46.25,
       "market_cap": 241842077696,
@@ -259,8 +259,8 @@
       ],
       "high_52w": 1537.0,
       "low_52w": 1187.0,
-      "ma25": 1193.6,
-      "ma75": 1213.4,
+      "ma25": 1194.1,
+      "ma75": 1213.3,
       "error": null
     },
     {
@@ -270,7 +270,7 @@
       "price": 1700.0,
       "prev_close": 1630.0,
       "day_change_pct": 4.29,
-      "yield": 370.0,
+      "yield": 355.0,
       "yield_error": true,
       "annual_dividend": 60.33,
       "market_cap": 30967302144,
@@ -302,8 +302,8 @@
       ],
       "high_52w": 1773.3334,
       "low_52w": 1391.6666,
-      "ma25": 1543.0,
-      "ma75": 1535.0,
+      "ma25": 1549.2,
+      "ma75": 1537.2,
       "error": null
     },
     {
@@ -313,7 +313,7 @@
       "price": 2358.0,
       "prev_close": 2330.0,
       "day_change_pct": 1.2,
-      "yield": 472.0,
+      "yield": 467.0,
       "yield_error": true,
       "annual_dividend": 110.0,
       "market_cap": 55397888000,
@@ -345,8 +345,8 @@
       ],
       "high_52w": 2445.0,
       "low_52w": 2107.0,
-      "ma25": 2256.2,
-      "ma75": 2257.5,
+      "ma25": 2260.2,
+      "ma75": 2258.9,
       "error": null
     },
     {
@@ -356,7 +356,7 @@
       "price": 2833.0,
       "prev_close": 2841.0,
       "day_change_pct": -0.28,
-      "yield": 422.0,
+      "yield": 424.0,
       "yield_error": true,
       "annual_dividend": 120.0,
       "market_cap": 43508543488,
@@ -388,8 +388,8 @@
       ],
       "high_52w": 3340.0,
       "low_52w": 2561.0,
-      "ma25": 2755.8,
-      "ma75": 2768.3,
+      "ma25": 2758.8,
+      "ma75": 2769.2,
       "error": null
     },
     {
@@ -399,7 +399,7 @@
       "price": 1178.0,
       "prev_close": 1160.0,
       "day_change_pct": 1.55,
-      "yield": 431.0,
+      "yield": 424.0,
       "yield_error": true,
       "annual_dividend": 50.0,
       "market_cap": 30679068672,
@@ -431,8 +431,8 @@
       ],
       "high_52w": 1457.0,
       "low_52w": 1155.0,
-      "ma25": 1224.2,
-      "ma75": 1257.1,
+      "ma25": 1222.3,
+      "ma75": 1256.1,
       "error": null
     },
     {
@@ -474,8 +474,8 @@
       ],
       "high_52w": 4403.0,
       "low_52w": 3513.0,
-      "ma25": 4010.2,
-      "ma75": 3870.9,
+      "ma25": 4017.1,
+      "ma75": 3875.0,
       "error": null
     },
     {
@@ -485,7 +485,7 @@
       "price": 2538.0,
       "prev_close": 2569.0,
       "day_change_pct": -1.21,
-      "yield": 545.0,
+      "yield": 552.0,
       "yield_error": true,
       "annual_dividend": 140.0,
       "market_cap": 51016183808,
@@ -517,8 +517,8 @@
       ],
       "high_52w": 2743.0,
       "low_52w": 1909.0,
-      "ma25": 2468.4,
-      "ma75": 2514.5,
+      "ma25": 2471.1,
+      "ma75": 2514.8,
       "error": null
     },
     {
@@ -560,8 +560,8 @@
       ],
       "high_52w": 1112.0,
       "low_52w": 748.0,
-      "ma25": 807.1,
-      "ma75": 807.6,
+      "ma25": 809.0,
+      "ma75": 808.2,
       "error": null
     },
     {
@@ -571,7 +571,7 @@
       "price": 7330.0,
       "prev_close": 7280.0,
       "day_change_pct": 0.69,
-      "yield": 440.0,
+      "yield": 437.0,
       "yield_error": true,
       "annual_dividend": 320.0,
       "market_cap": 324724064256,
@@ -603,8 +603,8 @@
       ],
       "high_52w": 8230.0,
       "low_52w": 6010.0,
-      "ma25": 7030.0,
-      "ma75": 7299.5,
+      "ma25": 7042.0,
+      "ma75": 7299.9,
       "error": null
     },
     {
@@ -614,7 +614,7 @@
       "price": 1954.0,
       "prev_close": 1944.5,
       "day_change_pct": 0.49,
-      "yield": 375.0,
+      "yield": 374.0,
       "yield_error": true,
       "annual_dividend": 73.0,
       "market_cap": 1483710791680,
@@ -646,8 +646,8 @@
       ],
       "high_52w": 2094.0,
       "low_52w": 1621.0,
-      "ma25": 1919.1,
-      "ma75": 1814.6,
+      "ma25": 1920.5,
+      "ma75": 1816.5,
       "error": null
     },
     {
@@ -657,11 +657,11 @@
       "price": 5382.0,
       "prev_close": 5312.0,
       "day_change_pct": 1.32,
-      "yield": 264.0,
+      "yield": 260.0,
       "yield_error": true,
       "annual_dividend": 140.0,
       "market_cap": 7603547537408,
-      "per": 11.840802,
+      "per": 11.6867895,
       "pbr": 1.1761117,
       "op_margin": 8.4,
       "payout_ratio": 27.6,
@@ -689,8 +689,8 @@
       ],
       "high_52w": 5565.0,
       "low_52w": 3683.0,
-      "ma25": 5255.9,
-      "ma75": 5140.1,
+      "ma25": 5261.0,
+      "ma75": 5143.3,
       "error": null
     },
     {
@@ -700,11 +700,11 @@
       "price": 1631.0,
       "prev_close": 1650.0,
       "day_change_pct": -1.15,
-      "yield": 370.0,
+      "yield": 374.0,
       "yield_error": true,
       "annual_dividend": 61.0,
       "market_cap": 6982550528,
-      "per": 8.683384,
+      "per": 8.784403,
       "pbr": 1.1274136,
       "op_margin": 11.92,
       "payout_ratio": 32.48,
@@ -733,7 +733,7 @@
       "high_52w": 1699.0,
       "low_52w": 1455.0,
       "ma25": 1630.3,
-      "ma75": 1603.3,
+      "ma75": 1603.7,
       "error": null
     },
     {
@@ -743,7 +743,7 @@
       "price": 6280.0,
       "prev_close": 6260.0,
       "day_change_pct": 0.32,
-      "yield": 383.0,
+      "yield": 382.0,
       "yield_error": true,
       "annual_dividend": 240.0,
       "market_cap": 72811208704,
@@ -775,8 +775,8 @@
       ],
       "high_52w": 7180.0,
       "low_52w": 5920.0,
-      "ma25": 6155.8,
-      "ma75": 6543.7,
+      "ma25": 6160.8,
+      "ma75": 6540.2,
       "error": null
     },
     {
@@ -786,7 +786,7 @@
       "price": 1849.0,
       "prev_close": 1837.0,
       "day_change_pct": 0.65,
-      "yield": 316.0,
+      "yield": 314.0,
       "yield_error": true,
       "annual_dividend": 58.0,
       "market_cap": 47487148032,
@@ -818,8 +818,8 @@
       ],
       "high_52w": 1870.0,
       "low_52w": 1395.0,
-      "ma25": 1729.5,
-      "ma75": 1722.5,
+      "ma25": 1734.2,
+      "ma75": 1724.2,
       "error": null
     },
     {
@@ -829,7 +829,7 @@
       "price": 1842.0,
       "prev_close": 1854.0,
       "day_change_pct": -0.65,
-      "yield": 469.0,
+      "yield": 472.0,
       "yield_error": true,
       "annual_dividend": 87.0,
       "market_cap": 71019331584,
@@ -861,8 +861,8 @@
       ],
       "high_52w": 2020.0,
       "low_52w": 1559.0,
-      "ma25": 1805.1,
-      "ma75": 1789.9,
+      "ma25": 1806.6,
+      "ma75": 1790.6,
       "error": null
     },
     {
@@ -876,7 +876,7 @@
       "yield_error": true,
       "annual_dividend": 54.5,
       "market_cap": 4525617315840,
-      "per": 11.581862,
+      "per": 11.58105,
       "pbr": 1.2631668,
       "op_margin": 31.24,
       "payout_ratio": 35.04,
@@ -904,8 +904,8 @@
       ],
       "high_52w": 1827.0,
       "low_52w": 1194.25,
-      "ma25": 1649.0,
-      "ma75": 1682.4,
+      "ma25": 1649.1,
+      "ma75": 1682.0,
       "error": null
     },
     {
@@ -915,7 +915,7 @@
       "price": 2311.0,
       "prev_close": 2305.0,
       "day_change_pct": 0.26,
-      "yield": 456.0,
+      "yield": 454.0,
       "yield_error": true,
       "annual_dividend": 105.0,
       "market_cap": 209845895168,
@@ -947,8 +947,8 @@
       ],
       "high_52w": 2761.0,
       "low_52w": 2051.0,
-      "ma25": 2257.5,
-      "ma75": 2231.2,
+      "ma25": 2259.6,
+      "ma75": 2232.2,
       "error": null
     },
     {
@@ -958,7 +958,7 @@
       "price": 493.0,
       "prev_close": 485.0,
       "day_change_pct": 1.65,
-      "yield": 371.0,
+      "yield": 365.0,
       "yield_error": true,
       "annual_dividend": 18.0,
       "market_cap": 174716944384,
@@ -990,8 +990,8 @@
       ],
       "high_52w": 528.0,
       "low_52w": 385.0,
-      "ma25": 465.1,
-      "ma75": 447.2,
+      "ma25": 466.2,
+      "ma75": 447.8,
       "error": null
     },
     {
@@ -1001,7 +1001,7 @@
       "price": 3352.0,
       "prev_close": 3332.0,
       "day_change_pct": 0.6,
-      "yield": 438.0,
+      "yield": 436.0,
       "yield_error": true,
       "annual_dividend": 146.0,
       "market_cap": 2173448224768,
@@ -1033,8 +1033,8 @@
       ],
       "high_52w": 3832.0,
       "low_52w": 3146.0,
-      "ma25": 3319.5,
-      "ma75": 3395.3,
+      "ma25": 3320.8,
+      "ma75": 3394.7,
       "error": null
     },
     {
@@ -1044,7 +1044,7 @@
       "price": 2586.5,
       "prev_close": 2589.5,
       "day_change_pct": -0.12,
-      "yield": 386.0,
+      "yield": 387.0,
       "yield_error": true,
       "annual_dividend": 100.0,
       "market_cap": 790243835904,
@@ -1076,8 +1076,8 @@
       ],
       "high_52w": 3086.0,
       "low_52w": 2216.5,
-      "ma25": 2510.5,
-      "ma75": 2532.0,
+      "ma25": 2513.6,
+      "ma75": 2532.8,
       "error": null
     },
     {
@@ -1087,7 +1087,7 @@
       "price": 869.0,
       "prev_close": 868.0,
       "day_change_pct": 0.12,
-      "yield": 438.0,
+      "yield": 437.0,
       "yield_error": true,
       "annual_dividend": 38.0,
       "market_cap": 10486219776,
@@ -1119,8 +1119,8 @@
       ],
       "high_52w": 905.0,
       "low_52w": 847.0,
-      "ma25": 855.9,
-      "ma75": 855.9,
+      "ma25": 856.5,
+      "ma75": 856.1,
       "error": null
     },
     {
@@ -1130,11 +1130,11 @@
       "price": 1328.0,
       "prev_close": 1344.0,
       "day_change_pct": -1.19,
-      "yield": 469.0,
+      "yield": 474.0,
       "yield_error": true,
       "annual_dividend": 63.0,
       "market_cap": 85734088704,
-      "per": 14.082714,
+      "per": 14.251986,
       "pbr": 1.1464999,
       "op_margin": 10.53,
       "payout_ratio": 66.81,
@@ -1162,8 +1162,8 @@
       ],
       "high_52w": 1494.0,
       "low_52w": 1225.0,
-      "ma25": 1292.5,
-      "ma75": 1347.6,
+      "ma25": 1293.9,
+      "ma75": 1347.4,
       "error": null
     },
     {
@@ -1173,7 +1173,7 @@
       "price": 1328.0,
       "prev_close": 1321.0,
       "day_change_pct": 0.53,
-      "yield": 379.0,
+      "yield": 377.0,
       "yield_error": true,
       "annual_dividend": 50.0,
       "market_cap": 16172839936,
@@ -1205,8 +1205,8 @@
       ],
       "high_52w": 1449.0,
       "low_52w": 1188.0,
-      "ma25": 1249.6,
-      "ma75": 1296.9,
+      "ma25": 1252.8,
+      "ma75": 1297.4,
       "error": null
     },
     {
@@ -1216,7 +1216,7 @@
       "price": 991.0,
       "prev_close": 995.0,
       "day_change_pct": -0.4,
-      "yield": 563.0,
+      "yield": 565.0,
       "yield_error": true,
       "annual_dividend": 56.0,
       "market_cap": 24634574848,
@@ -1248,8 +1248,8 @@
       ],
       "high_52w": 1086.0,
       "low_52w": 907.0,
-      "ma25": 978.0,
-      "ma75": 982.9,
+      "ma25": 978.5,
+      "ma75": 983.0,
       "error": null
     },
     {
@@ -1286,7 +1286,7 @@
       "price": 3365.0,
       "prev_close": 3350.0,
       "day_change_pct": 0.45,
-      "yield": 463.0,
+      "yield": 461.0,
       "yield_error": true,
       "annual_dividend": 155.0,
       "market_cap": 197833359360,
@@ -1318,8 +1318,8 @@
       ],
       "high_52w": 3400.0,
       "low_52w": 2818.0,
-      "ma25": 3285.6,
-      "ma75": 3203.1,
+      "ma25": 3288.8,
+      "ma75": 3205.3,
       "error": null
     },
     {
@@ -1329,7 +1329,7 @@
       "price": 933.1,
       "prev_close": 928.4,
       "day_change_pct": 0.51,
-      "yield": 474.0,
+      "yield": 472.0,
       "yield_error": true,
       "annual_dividend": 44.0,
       "market_cap": 800582926336,
@@ -1361,8 +1361,8 @@
       ],
       "high_52w": 1166.0,
       "low_52w": 835.6,
-      "ma25": 897.7,
-      "ma75": 888.0,
+      "ma25": 899.1,
+      "ma75": 888.6,
       "error": null
     },
     {
@@ -1372,7 +1372,7 @@
       "price": 962.0,
       "prev_close": 969.0,
       "day_change_pct": -0.72,
-      "yield": 392.0,
+      "yield": 395.0,
       "yield_error": true,
       "annual_dividend": 38.0,
       "market_cap": 39593324544,
@@ -1404,8 +1404,8 @@
       ],
       "high_52w": 983.0,
       "low_52w": 843.0,
-      "ma25": 924.5,
-      "ma75": 924.6,
+      "ma25": 926.0,
+      "ma75": 925.1,
       "error": null
     },
     {
@@ -1415,7 +1415,7 @@
       "price": 2348.0,
       "prev_close": 2329.0,
       "day_change_pct": 0.82,
-      "yield": 404.0,
+      "yield": 400.0,
       "yield_error": true,
       "annual_dividend": 94.0,
       "market_cap": 36380438528,
@@ -1447,8 +1447,8 @@
       ],
       "high_52w": 2620.0,
       "low_52w": 2135.0,
-      "ma25": 2276.6,
-      "ma75": 2246.5,
+      "ma25": 2279.5,
+      "ma75": 2247.8,
       "error": null
     },
     {
@@ -1458,7 +1458,7 @@
       "price": 3500.0,
       "prev_close": 3485.0,
       "day_change_pct": 0.43,
-      "yield": 488.0,
+      "yield": 486.0,
       "yield_error": true,
       "annual_dividend": 170.0,
       "market_cap": 56653750272,
@@ -1490,7 +1490,7 @@
       ],
       "high_52w": 3830.0,
       "low_52w": 2800.0,
-      "ma25": 3457.7,
+      "ma25": 3459.4,
       "ma75": 3501.8,
       "error": null
     },
@@ -1501,7 +1501,7 @@
       "price": 3350.0,
       "prev_close": 3290.0,
       "day_change_pct": 1.82,
-      "yield": 426.0,
+      "yield": 418.0,
       "yield_error": true,
       "annual_dividend": 140.0,
       "market_cap": 178673074176,
@@ -1533,8 +1533,8 @@
       ],
       "high_52w": 3450.0,
       "low_52w": 2615.0,
-      "ma25": 3238.8,
-      "ma75": 3067.0,
+      "ma25": 3243.3,
+      "ma75": 3070.8,
       "error": null
     },
     {
@@ -1564,8 +1564,8 @@
       ],
       "high_52w": 2249.5,
       "low_52w": 1728.5,
-      "ma25": 1809.8,
-      "ma75": 1807.1,
+      "ma25": 1813.7,
+      "ma75": 1808.5,
       "error": null
     },
     {
@@ -1595,8 +1595,8 @@
       ],
       "high_52w": 3655.0,
       "low_52w": 2859.0,
-      "ma25": 3497.6,
-      "ma75": 3496.3,
+      "ma25": 3502.6,
+      "ma75": 3498.0,
       "error": null
     },
     {
@@ -1606,7 +1606,7 @@
       "price": 1932.0,
       "prev_close": 1953.0,
       "day_change_pct": -1.08,
-      "yield": 369.0,
+      "yield": 373.0,
       "yield_error": true,
       "annual_dividend": 72.0,
       "market_cap": 123148738560,
@@ -1638,8 +1638,8 @@
       ],
       "high_52w": 3147.5,
       "low_52w": 1440.0,
-      "ma25": 1816.1,
-      "ma75": 1987.5,
+      "ma25": 1820.7,
+      "ma75": 1986.7,
       "error": null
     },
     {
@@ -1681,8 +1681,8 @@
       ],
       "high_52w": 3058.0,
       "low_52w": 2229.5,
-      "ma25": 2600.3,
-      "ma75": 2532.1,
+      "ma25": 2609.2,
+      "ma75": 2536.0,
       "error": null
     },
     {
@@ -1692,7 +1692,7 @@
       "price": 1988.0,
       "prev_close": 1959.0,
       "day_change_pct": 1.48,
-      "yield": 357.0,
+      "yield": 352.0,
       "yield_error": true,
       "annual_dividend": 70.0,
       "market_cap": 72401018880,
@@ -1724,8 +1724,8 @@
       ],
       "high_52w": 2190.0,
       "low_52w": 1648.0,
-      "ma25": 1984.6,
-      "ma75": 1950.5,
+      "ma25": 1984.8,
+      "ma75": 1951.0,
       "error": null
     },
     {
@@ -1767,7 +1767,7 @@
       ],
       "high_52w": 6480.0,
       "low_52w": 4535.0,
-      "ma25": 4693.1,
+      "ma25": 4697.4,
       "ma75": 4793.3,
       "error": null
     },
@@ -1778,7 +1778,7 @@
       "price": 547.0,
       "prev_close": 548.0,
       "day_change_pct": -0.18,
-      "yield": 474.0,
+      "yield": 475.0,
       "yield_error": true,
       "annual_dividend": 26.0,
       "market_cap": 14202854400,
@@ -1810,8 +1810,8 @@
       ],
       "high_52w": 718.0,
       "low_52w": 525.0,
-      "ma25": 540.2,
-      "ma75": 561.2,
+      "ma25": 540.5,
+      "ma75": 561.0,
       "error": null
     },
     {
@@ -1853,8 +1853,8 @@
       ],
       "high_52w": 1588.0,
       "low_52w": 1046.0,
-      "ma25": 1385.6,
-      "ma75": 1419.3,
+      "ma25": 1388.1,
+      "ma75": 1419.7,
       "error": null
     },
     {
@@ -1864,7 +1864,7 @@
       "price": 880.0,
       "prev_close": 878.0,
       "day_change_pct": 0.23,
-      "yield": 410.0,
+      "yield": 409.0,
       "yield_error": true,
       "annual_dividend": 36.0,
       "market_cap": 51816370176,
@@ -1896,8 +1896,8 @@
       ],
       "high_52w": 926.0,
       "low_52w": 747.6667,
-      "ma25": 869.9,
-      "ma75": 864.2,
+      "ma25": 870.3,
+      "ma75": 864.4,
       "error": null
     },
     {
@@ -1907,7 +1907,7 @@
       "price": 1856.0,
       "prev_close": 1849.0,
       "day_change_pct": 0.38,
-      "yield": 346.0,
+      "yield": 345.0,
       "yield_error": true,
       "annual_dividend": 64.0,
       "market_cap": 58296356864,
@@ -1939,8 +1939,8 @@
       ],
       "high_52w": 2469.0,
       "low_52w": 1718.0,
-      "ma25": 1769.4,
-      "ma75": 1837.7,
+      "ma25": 1772.8,
+      "ma75": 1838.0,
       "error": null
     },
     {
@@ -1950,7 +1950,7 @@
       "price": 2018.0,
       "prev_close": 2011.0,
       "day_change_pct": 0.35,
-      "yield": 448.0,
+      "yield": 446.0,
       "yield_error": true,
       "annual_dividend": 90.0,
       "market_cap": 57514995712,
@@ -1982,8 +1982,8 @@
       ],
       "high_52w": 2567.0,
       "low_52w": 1920.0,
-      "ma25": 1978.6,
-      "ma75": 2098.9,
+      "ma25": 1980.2,
+      "ma75": 2097.8,
       "error": null
     },
     {
@@ -2025,8 +2025,8 @@
       ],
       "high_52w": 5632.5,
       "low_52w": 3210.5,
-      "ma25": 3816.1,
-      "ma75": 3719.2,
+      "ma25": 3820.7,
+      "ma75": 3722.1,
       "error": null
     },
     {
@@ -2068,8 +2068,8 @@
       ],
       "high_52w": 2549.0,
       "low_52w": 1695.0,
-      "ma25": 2193.0,
-      "ma75": 2296.9,
+      "ma25": 2191.9,
+      "ma75": 2295.2,
       "error": null
     },
     {
@@ -2111,8 +2111,8 @@
       ],
       "high_52w": 4340.0,
       "low_52w": 3535.0,
-      "ma25": 3806.2,
-      "ma75": 4005.7,
+      "ma25": 3810.2,
+      "ma75": 4004.3,
       "error": null
     },
     {
@@ -2122,7 +2122,7 @@
       "price": 2480.0,
       "prev_close": 2467.0,
       "day_change_pct": 0.53,
-      "yield": 527.0,
+      "yield": 524.0,
       "yield_error": true,
       "annual_dividend": 130.0,
       "market_cap": 26953117696,
@@ -2154,8 +2154,8 @@
       ],
       "high_52w": 2778.0,
       "low_52w": 2262.0,
-      "ma25": 2380.7,
-      "ma75": 2439.7,
+      "ma25": 2384.6,
+      "ma75": 2440.2,
       "error": null
     },
     {
@@ -2165,7 +2165,7 @@
       "price": 4215.0,
       "prev_close": 4255.0,
       "day_change_pct": -0.94,
-      "yield": 367.0,
+      "yield": 370.0,
       "yield_error": true,
       "annual_dividend": 156.0,
       "market_cap": 145196138496,
@@ -2197,8 +2197,8 @@
       ],
       "high_52w": 5840.0,
       "low_52w": 3675.0,
-      "ma25": 4075.0,
-      "ma75": 3952.5,
+      "ma25": 4080.6,
+      "ma75": 3956.0,
       "error": null
     },
     {
@@ -2208,11 +2208,11 @@
       "price": 3490.0,
       "prev_close": 3495.0,
       "day_change_pct": -0.14,
-      "yield": 572.0,
+      "yield": 573.0,
       "yield_error": true,
       "annual_dividend": 200.0,
       "market_cap": 156310781952,
-      "per": 11.419036,
+      "per": 11.435499,
       "pbr": 0.5100155,
       "op_margin": 9.44,
       "payout_ratio": 65.44,
@@ -2240,8 +2240,8 @@
       ],
       "high_52w": 4465.0,
       "low_52w": 3230.0,
-      "ma25": 3361.2,
-      "ma75": 3435.7,
+      "ma25": 3366.4,
+      "ma75": 3436.4,
       "error": null
     },
     {
@@ -2251,7 +2251,7 @@
       "price": 4484.0,
       "prev_close": 4422.0,
       "day_change_pct": 1.4,
-      "yield": 249.0,
+      "yield": 245.0,
       "yield_error": true,
       "annual_dividend": 110.0,
       "market_cap": 789379284992,
@@ -2283,8 +2283,8 @@
       ],
       "high_52w": 4514.0,
       "low_52w": 3163.0,
-      "ma25": 4119.1,
-      "ma75": 4058.4,
+      "ma25": 4133.7,
+      "ma75": 4064.1,
       "error": null
     },
     {
@@ -2294,7 +2294,7 @@
       "price": 5210.0,
       "prev_close": 5150.0,
       "day_change_pct": 1.17,
-      "yield": 466.0,
+      "yield": 461.0,
       "yield_error": true,
       "annual_dividend": 240.0,
       "market_cap": 64259510272,
@@ -2326,8 +2326,8 @@
       ],
       "high_52w": 5870.0,
       "low_52w": 4270.0,
-      "ma25": 5038.5,
-      "ma75": 4824.1,
+      "ma25": 5045.4,
+      "ma75": 4829.3,
       "error": null
     },
     {
@@ -2337,7 +2337,7 @@
       "price": 1261.0,
       "prev_close": 1267.0,
       "day_change_pct": -0.47,
-      "yield": 489.0,
+      "yield": 492.0,
       "yield_error": true,
       "annual_dividend": 62.0,
       "market_cap": 12323649536,
@@ -2369,7 +2369,7 @@
       ],
       "high_52w": 1628.0,
       "low_52w": 1090.0,
-      "ma25": 1215.6,
+      "ma25": 1217.4,
       "ma75": 1264.9,
       "error": null
     },
@@ -2380,7 +2380,7 @@
       "price": 3904.0,
       "prev_close": 3871.0,
       "day_change_pct": 0.85,
-      "yield": 313.0,
+      "yield": 310.0,
       "yield_error": true,
       "annual_dividend": 121.0,
       "market_cap": 601215270912,
@@ -2412,8 +2412,8 @@
       ],
       "high_52w": 4154.0,
       "low_52w": 3284.0,
-      "ma25": 3749.9,
-      "ma75": 3585.3,
+      "ma25": 3756.0,
+      "ma75": 3589.6,
       "error": null
     },
     {
@@ -2423,7 +2423,7 @@
       "price": 3191.0,
       "prev_close": 3172.0,
       "day_change_pct": 0.6,
-      "yield": 252.0,
+      "yield": 251.0,
       "yield_error": true,
       "annual_dividend": 80.0,
       "market_cap": 790144679936,
@@ -2455,8 +2455,8 @@
       ],
       "high_52w": 3385.0,
       "low_52w": 2375.5,
-      "ma25": 3254.8,
-      "ma75": 3049.6,
+      "ma25": 3252.3,
+      "ma75": 3051.5,
       "error": null
     },
     {
@@ -2466,7 +2466,7 @@
       "price": 1158.0,
       "prev_close": 1140.0,
       "day_change_pct": 1.58,
-      "yield": 333.0,
+      "yield": 328.0,
       "yield_error": true,
       "annual_dividend": 38.0,
       "market_cap": 181527281664,
@@ -2498,8 +2498,8 @@
       ],
       "high_52w": 1224.0,
       "low_52w": 820.0,
-      "ma25": 1126.7,
-      "ma75": 1087.3,
+      "ma25": 1128.0,
+      "ma75": 1088.2,
       "error": null
     },
     {
@@ -2509,7 +2509,7 @@
       "price": 6250.0,
       "prev_close": 6350.0,
       "day_change_pct": -1.57,
-      "yield": 268.0,
+      "yield": 272.0,
       "yield_error": true,
       "annual_dividend": 170.0,
       "market_cap": 110212923392,
@@ -2541,8 +2541,8 @@
       ],
       "high_52w": 8660.0,
       "low_52w": 4015.0,
-      "ma25": 6267.9,
-      "ma75": 6377.3,
+      "ma25": 6267.2,
+      "ma75": 6375.6,
       "error": null
     },
     {
@@ -2552,7 +2552,7 @@
       "price": 597.2,
       "prev_close": 588.4,
       "day_change_pct": 1.5,
-      "yield": 266.0,
+      "yield": 262.0,
       "yield_error": true,
       "annual_dividend": 15.67,
       "market_cap": 16679319896064,
@@ -2584,8 +2584,8 @@
       ],
       "high_52w": 616.5,
       "low_52w": 368.6,
-      "ma25": 582.2,
-      "ma75": 562.9,
+      "ma25": 582.8,
+      "ma75": 563.4,
       "error": null
     },
     {
@@ -2595,7 +2595,7 @@
       "price": 6270.0,
       "prev_close": 6199.0,
       "day_change_pct": 1.15,
-      "yield": 307.0,
+      "yield": 303.0,
       "yield_error": true,
       "annual_dividend": 190.0,
       "market_cap": 5554350587904,
@@ -2627,8 +2627,8 @@
       ],
       "high_52w": 7980.0,
       "low_52w": 5000.0,
-      "ma25": 6021.0,
-      "ma75": 6541.2,
+      "ma25": 6031.0,
+      "ma75": 6537.6,
       "error": null
     },
     {
@@ -2638,7 +2638,7 @@
       "price": 2719.0,
       "prev_close": 2714.5,
       "day_change_pct": 0.17,
-      "yield": 354.0,
+      "yield": 353.0,
       "yield_error": true,
       "annual_dividend": 96.0,
       "market_cap": 1330022711296,
@@ -2670,8 +2670,8 @@
       ],
       "high_52w": 2794.0,
       "low_52w": 1939.0,
-      "ma25": 2608.5,
-      "ma75": 2592.6,
+      "ma25": 2612.9,
+      "ma75": 2594.3,
       "error": null
     },
     {
@@ -2681,7 +2681,7 @@
       "price": 1162.0,
       "prev_close": 1155.0,
       "day_change_pct": 0.61,
-      "yield": 390.0,
+      "yield": 387.0,
       "yield_error": true,
       "annual_dividend": 45.0,
       "market_cap": 7613621760,
@@ -2713,8 +2713,8 @@
       ],
       "high_52w": 1356.0,
       "low_52w": 1139.0,
-      "ma25": 1145.6,
-      "ma75": 1157.0,
+      "ma25": 1146.3,
+      "ma75": 1157.1,
       "error": null
     },
     {
@@ -2724,7 +2724,7 @@
       "price": 1753.0,
       "prev_close": 1770.0,
       "day_change_pct": -0.96,
-      "yield": 237.0,
+      "yield": 240.0,
       "yield_error": true,
       "annual_dividend": 42.0,
       "market_cap": 45325615104,
@@ -2756,8 +2756,8 @@
       ],
       "high_52w": 2520.0,
       "low_52w": 1321.0,
-      "ma25": 1776.3,
-      "ma75": 1964.1,
+      "ma25": 1775.4,
+      "ma75": 1961.3,
       "error": null
     },
     {
@@ -2767,7 +2767,7 @@
       "price": 7078.0,
       "prev_close": 6996.0,
       "day_change_pct": 1.17,
-      "yield": 292.0,
+      "yield": 288.0,
       "yield_error": true,
       "annual_dividend": 204.0,
       "market_cap": 11306743627776,
@@ -2799,8 +2799,8 @@
       ],
       "high_52w": 7499.0,
       "low_52w": 4710.0,
-      "ma25": 7109.2,
-      "ma75": 6525.3,
+      "ma25": 7108.0,
+      "ma75": 6532.7,
       "error": null
     },
     {
@@ -2810,7 +2810,7 @@
       "price": 1766.5,
       "prev_close": 1775.0,
       "day_change_pct": -0.48,
-      "yield": 327.0,
+      "yield": 328.0,
       "yield_error": true,
       "annual_dividend": 58.0,
       "market_cap": 802494808064,
@@ -2842,8 +2842,8 @@
       ],
       "high_52w": 2131.5,
       "low_52w": 1623.5,
-      "ma25": 1796.5,
-      "ma75": 1817.1,
+      "ma25": 1795.3,
+      "ma75": 1816.4,
       "error": null
     },
     {
@@ -2885,8 +2885,8 @@
       ],
       "high_52w": 870.0,
       "low_52w": 581.0,
-      "ma25": 598.6,
-      "ma75": 639.3,
+      "ma25": 599.8,
+      "ma75": 639.2,
       "error": null
     },
     {
@@ -2896,7 +2896,7 @@
       "price": 1532.0,
       "prev_close": 1525.0,
       "day_change_pct": 0.46,
-      "yield": 459.0,
+      "yield": 457.0,
       "yield_error": true,
       "annual_dividend": 70.0,
       "market_cap": 59323813888,
@@ -2928,8 +2928,8 @@
       ],
       "high_52w": 1621.0,
       "low_52w": 927.6667,
-      "ma25": 1424.9,
-      "ma75": 1332.9,
+      "ma25": 1429.2,
+      "ma75": 1335.5,
       "error": null
     },
     {
@@ -2939,7 +2939,7 @@
       "price": 1956.0,
       "prev_close": 1934.0,
       "day_change_pct": 1.14,
-      "yield": 259.0,
+      "yield": 256.0,
       "yield_error": true,
       "annual_dividend": 50.0,
       "market_cap": 74458660864,
@@ -2971,8 +2971,8 @@
       ],
       "high_52w": 2156.0,
       "low_52w": 1598.0,
-      "ma25": 1894.2,
-      "ma75": 1898.2,
+      "ma25": 1896.7,
+      "ma75": 1899.0,
       "error": null
     },
     {
@@ -2982,7 +2982,7 @@
       "price": 4400.0,
       "prev_close": 4420.0,
       "day_change_pct": -0.45,
-      "yield": 525.0,
+      "yield": 527.0,
       "yield_error": true,
       "annual_dividend": 232.0,
       "market_cap": 150287319040,
@@ -3014,8 +3014,8 @@
       ],
       "high_52w": 5070.0,
       "low_52w": 4190.0,
-      "ma25": 4497.5,
-      "ma75": 4545.3,
+      "ma25": 4493.6,
+      "ma75": 4543.4,
       "error": null
     },
     {
@@ -3025,7 +3025,7 @@
       "price": 1833.0,
       "prev_close": 1813.0,
       "day_change_pct": 1.1,
-      "yield": 397.0,
+      "yield": 393.0,
       "yield_error": true,
       "annual_dividend": 72.0,
       "market_cap": 6605383401472,
@@ -3057,8 +3057,8 @@
       ],
       "high_52w": 1959.0,
       "low_52w": 1301.0,
-      "ma25": 1772.2,
-      "ma75": 1803.4,
+      "ma25": 1774.6,
+      "ma75": 1803.8,
       "error": null
     },
     {
@@ -3068,7 +3068,7 @@
       "price": 1700.0,
       "prev_close": 1699.0,
       "day_change_pct": 0.06,
-      "yield": 436.0,
+      "yield": 435.0,
       "yield_error": true,
       "annual_dividend": 74.0,
       "market_cap": 11593282560,
@@ -3100,8 +3100,8 @@
       ],
       "high_52w": 1850.0,
       "low_52w": 1680.0,
-      "ma25": 1676.0,
-      "ma75": 1689.4,
+      "ma25": 1677.0,
+      "ma75": 1689.5,
       "error": null
     },
     {
@@ -3111,7 +3111,7 @@
       "price": 3990.0,
       "prev_close": 4085.0,
       "day_change_pct": -2.33,
-      "yield": 181.0,
+      "yield": 185.0,
       "yield_error": true,
       "annual_dividend": 74.0,
       "market_cap": 62020132864,
@@ -3143,8 +3143,8 @@
       ],
       "high_52w": 4630.0,
       "low_52w": 2220.0,
-      "ma25": 3967.3,
-      "ma75": 4154.8,
+      "ma25": 3968.2,
+      "ma75": 4152.6,
       "error": null
     },
     {
@@ -3154,7 +3154,7 @@
       "price": 6169.0,
       "prev_close": 6109.0,
       "day_change_pct": 0.98,
-      "yield": 223.0,
+      "yield": 220.0,
       "yield_error": true,
       "annual_dividend": 136.0,
       "market_cap": 10952625881088,
@@ -3186,8 +3186,8 @@
       ],
       "high_52w": 7769.0,
       "low_52w": 5200.0,
-      "ma25": 5957.7,
-      "ma75": 6456.6,
+      "ma25": 5966.2,
+      "ma75": 6452.8,
       "error": null
     },
     {
@@ -3197,7 +3197,7 @@
       "price": 1647.5,
       "prev_close": 1656.5,
       "day_change_pct": -0.54,
-      "yield": 290.0,
+      "yield": 291.0,
       "yield_error": true,
       "annual_dividend": 48.0,
       "market_cap": 2197443837952,
@@ -3229,8 +3229,8 @@
       ],
       "high_52w": 1906.0,
       "low_52w": 1389.0,
-      "ma25": 1612.2,
-      "ma75": 1595.7,
+      "ma25": 1613.6,
+      "ma75": 1596.4,
       "error": null
     },
     {
@@ -3240,7 +3240,7 @@
       "price": 8090.0,
       "prev_close": 8110.0,
       "day_change_pct": -0.25,
-      "yield": 617.0,
+      "yield": 618.0,
       "yield_error": true,
       "annual_dividend": 500.0,
       "market_cap": 23313891328,
@@ -3272,8 +3272,8 @@
       ],
       "high_52w": 10440.0,
       "low_52w": 7590.0,
-      "ma25": 8139.6,
-      "ma75": 8545.5,
+      "ma25": 8137.6,
+      "ma75": 8539.5,
       "error": null
     },
     {
@@ -3310,7 +3310,7 @@
       "price": 4356.0,
       "prev_close": 4324.0,
       "day_change_pct": 0.74,
-      "yield": 301.0,
+      "yield": 298.0,
       "yield_error": true,
       "annual_dividend": 130.0,
       "market_cap": 5375826329600,
@@ -3342,8 +3342,8 @@
       ],
       "high_52w": 4465.0,
       "low_52w": 3180.0,
-      "ma25": 4294.1,
-      "ma75": 4059.2,
+      "ma25": 4296.5,
+      "ma75": 4063.1,
       "error": null
     },
     {
@@ -3385,8 +3385,8 @@
       ],
       "high_52w": 3595.0,
       "low_52w": 3205.0,
-      "ma25": 3357.5,
-      "ma75": 3358.9,
+      "ma25": 3359.8,
+      "ma75": 3359.7,
       "error": null
     },
     {
@@ -3400,7 +3400,7 @@
       "yield_error": true,
       "annual_dividend": 64.0,
       "market_cap": 758193192960,
-      "per": 20.981958,
+      "per": 20.98023,
       "pbr": 1.4823489,
       "op_margin": 11.9,
       "payout_ratio": 96.9,
@@ -3428,8 +3428,8 @@
       ],
       "high_52w": 3224.0,
       "low_52w": 1852.0,
-      "ma25": 2415.2,
-      "ma75": 2403.1,
+      "ma25": 2420.5,
+      "ma75": 2405.0,
       "error": null
     },
     {
@@ -3439,7 +3439,7 @@
       "price": 4987.0,
       "prev_close": 5002.0,
       "day_change_pct": -0.3,
-      "yield": 320.0,
+      "yield": 321.0,
       "yield_error": true,
       "annual_dividend": 160.0,
       "market_cap": 4155782463488,
@@ -3471,8 +3471,8 @@
       ],
       "high_52w": 5134.0,
       "low_52w": 3987.0,
-      "ma25": 4914.2,
-      "ma75": 4713.5,
+      "ma25": 4917.2,
+      "ma75": 4717.2,
       "error": null
     },
     {
@@ -3482,7 +3482,7 @@
       "price": 2393.0,
       "prev_close": 2370.5,
       "day_change_pct": 0.95,
-      "yield": 186.0,
+      "yield": 184.0,
       "yield_error": true,
       "annual_dividend": 44.0,
       "market_cap": 16428270878720,
@@ -3514,8 +3514,8 @@
       ],
       "high_52w": 2435.5,
       "low_52w": 1802.0,
-      "ma25": 2307.0,
-      "ma75": 2287.2,
+      "ma25": 2310.5,
+      "ma75": 2288.6,
       "error": null
     },
     {
@@ -3525,7 +3525,7 @@
       "price": 4784.0,
       "prev_close": 4748.0,
       "day_change_pct": 0.76,
-      "yield": 263.0,
+      "yield": 261.0,
       "yield_error": true,
       "annual_dividend": 125.0,
       "market_cap": 7750491308032,
@@ -3557,8 +3557,8 @@
       ],
       "high_52w": 6328.0,
       "low_52w": 4295.0,
-      "ma25": 4658.1,
-      "ma75": 4814.0,
+      "ma25": 4663.2,
+      "ma75": 4813.6,
       "error": null
     },
     {
@@ -3568,7 +3568,7 @@
       "price": 4966.0,
       "prev_close": 4875.0,
       "day_change_pct": 1.87,
-      "yield": 267.0,
+      "yield": 262.0,
       "yield_error": true,
       "annual_dividend": 130.0,
       "market_cap": 13952650051584,
@@ -3600,8 +3600,8 @@
       ],
       "high_52w": 6675.0,
       "low_52w": 4407.0,
-      "ma25": 4691.0,
-      "ma75": 4856.9,
+      "ma25": 4702.0,
+      "ma75": 4858.3,
       "error": null
     },
     {
@@ -3611,7 +3611,7 @@
       "price": 1723.5,
       "prev_close": 1696.0,
       "day_change_pct": 1.62,
-      "yield": 259.0,
+      "yield": 255.0,
       "yield_error": true,
       "annual_dividend": 44.0,
       "market_cap": 8144483778560,
@@ -3643,8 +3643,8 @@
       ],
       "high_52w": 1943.75,
       "low_52w": 1350.0,
-      "ma25": 1627.9,
-      "ma75": 1686.6,
+      "ma25": 1631.7,
+      "ma75": 1687.1,
       "error": null
     },
     {
@@ -3654,7 +3654,7 @@
       "price": 5283.0,
       "prev_close": 5192.0,
       "day_change_pct": 1.75,
-      "yield": 243.0,
+      "yield": 239.0,
       "yield_error": true,
       "annual_dividend": 126.0,
       "market_cap": 19320449007616,
@@ -3686,8 +3686,8 @@
       ],
       "high_52w": 6012.0,
       "low_52w": 3586.0,
-      "ma25": 5166.1,
-      "ma75": 4982.1,
+      "ma25": 5170.8,
+      "ma75": 4986.1,
       "error": null
     },
     {
@@ -3756,8 +3756,8 @@
       ],
       "high_52w": 3813.0,
       "low_52w": 2493.0,
-      "ma25": 3122.4,
-      "ma75": 3350.2,
+      "ma25": 3121.5,
+      "ma75": 3346.9,
       "error": null
     },
     {
@@ -3767,7 +3767,7 @@
       "price": 2999.0,
       "prev_close": 2998.5,
       "day_change_pct": 0.02,
-      "yield": 334.0,
+      "yield": 333.0,
       "yield_error": true,
       "annual_dividend": 100.0,
       "market_cap": 22685023207424,
@@ -3799,8 +3799,8 @@
       ],
       "high_52w": 3630.0,
       "low_52w": 2463.5,
-      "ma25": 3003.5,
-      "ma75": 3173.6,
+      "ma25": 3003.3,
+      "ma75": 3171.2,
       "error": null
     },
     {
@@ -3810,7 +3810,7 @@
       "price": 5528.0,
       "prev_close": 5475.0,
       "day_change_pct": 0.97,
-      "yield": 321.0,
+      "yield": 318.0,
       "yield_error": true,
       "annual_dividend": 175.9,
       "market_cap": 5904591224832,
@@ -3842,8 +3842,8 @@
       ],
       "high_52w": 6680.0,
       "low_52w": 4528.0,
-      "ma25": 5381.0,
-      "ma75": 5622.4,
+      "ma25": 5386.9,
+      "ma75": 5621.2,
       "error": null
     },
     {
@@ -3885,8 +3885,8 @@
       ],
       "high_52w": 1541.5,
       "low_52w": 1231.0,
-      "ma25": 1277.4,
-      "ma75": 1308.1,
+      "ma25": 1279.3,
+      "ma75": 1308.3,
       "error": null
     },
     {
@@ -3896,7 +3896,7 @@
       "price": 1130.0,
       "prev_close": 1115.0,
       "day_change_pct": 1.35,
-      "yield": 502.0,
+      "yield": 496.0,
       "yield_error": true,
       "annual_dividend": 56.0,
       "market_cap": 11595720704,
@@ -3928,8 +3928,8 @@
       ],
       "high_52w": 1190.0,
       "low_52w": 1092.0,
-      "ma25": 1105.6,
-      "ma75": 1115.6,
+      "ma25": 1106.6,
+      "ma75": 1115.8,
       "error": null
     },
     {
@@ -3939,7 +3939,7 @@
       "price": 187.5,
       "prev_close": 182.4,
       "day_change_pct": 2.8,
-      "yield": 296.0,
+      "yield": 288.0,
       "yield_error": true,
       "annual_dividend": 5.4,
       "market_cap": 15109576458240,
@@ -3971,8 +3971,8 @@
       ],
       "high_52w": 187.9,
       "low_52w": 142.6,
-      "ma25": 175.0,
-      "ma75": 172.5,
+      "ma25": 175.5,
+      "ma75": 172.7,
       "error": null
     },
     {
@@ -3982,7 +3982,7 @@
       "price": 2940.0,
       "prev_close": 2888.5,
       "day_change_pct": 1.78,
-      "yield": 291.0,
+      "yield": 286.0,
       "yield_error": true,
       "annual_dividend": 84.0,
       "market_cap": 10829548224512,
@@ -4014,8 +4014,8 @@
       ],
       "high_52w": 3121.0,
       "low_52w": 2493.0,
-      "ma25": 2841.0,
-      "ma75": 2883.7,
+      "ma25": 2844.9,
+      "ma75": 2884.4,
       "error": null
     },
     {
@@ -4025,11 +4025,11 @@
       "price": 3040.0,
       "prev_close": 3060.0,
       "day_change_pct": -0.65,
-      "yield": 229.0,
+      "yield": 230.0,
       "yield_error": true,
       "annual_dividend": 70.0,
       "market_cap": 276583809024,
-      "per": 18.912529,
+      "per": 18.913706,
       "pbr": 2.7474887,
       "op_margin": 23.91,
       "payout_ratio": 43.55,
@@ -4057,8 +4057,8 @@
       ],
       "high_52w": 4505.0,
       "low_52w": 2815.0,
-      "ma25": 3087.9,
-      "ma75": 3508.0,
+      "ma25": 3086.0,
+      "ma75": 3501.7,
       "error": null
     },
     {
@@ -4068,7 +4068,7 @@
       "price": 2364.0,
       "prev_close": 2359.0,
       "day_change_pct": 0.21,
-      "yield": 424.0,
+      "yield": 423.0,
       "yield_error": true,
       "annual_dividend": 100.0,
       "market_cap": 12867843072,
@@ -4100,8 +4100,8 @@
       ],
       "high_52w": 2850.0,
       "low_52w": 2257.0,
-      "ma25": 2325.9,
-      "ma75": 2416.2,
+      "ma25": 2327.4,
+      "ma75": 2415.5,
       "error": null
     }
   ]
